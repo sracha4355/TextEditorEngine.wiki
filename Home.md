@@ -30,15 +30,17 @@ void setCurrentLine(int):
 bool remove():
 - based on the current location in the TextBuffer, remove can combine two lines into one or remove a character on the current line, the value of m_currentLine.
 - if the beginning of the gap of our current GapBuffer is at the beginning of the then logically, the current line will be merged with the line above it when a remove operation occurs
-	Ex:
-	Hello world
-	Hello next line
+	
+Ex:
+Hello world
+
+Hello 
 	- if the Gap Buffer's gap of line 2 is at the beginning, a 
 	remove operation will result in 
 	Hello worldHello 
 
 			
-		void createNewLine();
+void createNewLine();
 		
 		/* shifts a portion of text onto a line under the currentLine, how much of the text depends
 		on the position in buffer */
